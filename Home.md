@@ -130,4 +130,21 @@ Now you can execute `cabal test`.
 vagrant@precise32:/vagrant$ cabal test
 ```
 
+### Take a Rest
+
+When you leave the development of Egison, type this.
+
+```shell
+$ cd (The path to egison3)
+$ vagrant halt
+```
+
+This will shutdown your VM gracefully ([doc](http://docs-v1.vagrantup.com/v1/docs/getting-started/teardown.html)).
+
+When you want to delete the VM image, type this.
+
+```shell
+$ vagrant destroy
+```
+
 That's all. Enjoy!!
