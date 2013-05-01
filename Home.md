@@ -15,6 +15,8 @@ It will create egison3 directory.
 
 For now, we use this VM ["haskell-eval"](https://www.fpcomplete.com/page/haskell-eval-vm) via [vagrant 1.1](http://www.vagrantup.com/). The VM needs about 6GB disk space. 8MB space will be enough.
 
+* [Install VirtualBox](https://www.virtualbox.org/wiki/Downloads). 
+
 * [Install vagrant](http://docs-v1.vagrantup.com/v1/docs/getting-started/). For Mac OSX, using ruby-gem is easy. 
  
 * setup haskell-eval VM in egison directory
