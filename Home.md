@@ -31,7 +31,7 @@ $ vagrant init
 Now, your egison directory should be like this.
 
 ```shell
-stakei@stakeis-2 ~/dev/egison3 (takei-shg)
+hoge@fuga ~/dev/egison3 (takei-shg)
 $ ls
 LICENSE  README.md  Vagrantfile  benchmark  cabal-dev  dist  egison.cabal  elisp  hs-src  lib  sample  test
 ```
@@ -48,7 +48,7 @@ $ vagrant up
 After the vagrant VM is ready, let's connect to the VM.
 
 ```shell
-stakei@stakeis-2 ~/dev/egison3 (takei-shg)
+hoge@fuga ~/dev/egison3 (takei-shg)
 $ vagrant ssh
 Welcome to Ubuntu 12.04 LTS (GNU/Linux 3.2.0-23-generic-pae i686)
 
