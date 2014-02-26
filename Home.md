@@ -1,15 +1,15 @@
-Welcome to the egison3 wiki!
+Welcome to the egison wiki!
 
 How to start Development
 -------------------------
 
-### Checkout Egison3
+### Checkout Egison
 
 ```shell
-$ git clone https://github.com/egisatoshi/egison3.git
+$ git clone https://github.com/egisatoshi/egison.git
 ```
 
-It will create egison3 directory.
+It will create egison directory.
 
 ### Setup VM environment
 
@@ -135,7 +135,7 @@ vagrant@precise32:/vagrant$ cabal test
 When you leave the development of Egison, type this.
 
 ```shell
-$ cd (The path to egison3)
+$ cd (The path to egison)
 $ vagrant halt
 ```
 
