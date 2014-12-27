@@ -17,6 +17,9 @@
 
 ### By the Creator
 
+## Presentation on Egison
+
+* Rakuten Technology Conference 2014 - The Pattern-Matching-Oriented Programming Language Egison([video](https://www.youtube.com/watch?v=AjA3cjupwbA#t=2053), [slide](http://www.slideshare.net/rakutentech/d2-egison-techconf?ref=http://www.slideshare.net/slideshow/embed_code/41146701))
 
 ## 公式Webサイト(日本語)
 
