@@ -60,7 +60,7 @@
 
 ## Other Information
 
-### Articles that refer Egison
+### Articles that refer to Egison
 
 * [Waves of Questionable Answers - Present & Past Pattern Matching](http://jongejan.dk/pattern-matching-pastpresent/)
 
