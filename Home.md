@@ -1,150 +1,24 @@
-Welcome to the egison wiki!
+# Documentations on Egison
 
-How to start Development
--------------------------
+## Website
 
-### Checkout Egison
+[The Egison Programming Language](http://www.egison.org)
+[egison/egison on GitHub](https://github.com/egison/egison)
 
-```shell
-$ git clone https://github.com/egisatoshi/egison.git
-```
+## Articles
 
-It will create egison directory.
+## Online Media
 
-### Setup VM environment
+[InfoWorld - Not the usual suspects: 10 plucky programming languages on the rise](http://www.infoworld.com/article/2606823/application-development/146094-Ten-useful-programming-languages-you-might-not-know-about.html)
 
-For now, we use this VM ["haskell-eval"](https://www.fpcomplete.com/page/haskell-eval-vm) via [vagrant 1.1](http://www.vagrantup.com/). The VM needs about 6GB disk space. 8MB space will be enough.
+### By the Creator
 
-* [Install VirtualBox](https://www.virtualbox.org/wiki/Downloads). 
+## Website in Japanese
 
-* [Install vagrant](http://docs-v1.vagrantup.com/v1/docs/getting-started/). For Mac OSX, using ruby-gem is easy. 
- 
-* setup haskell-eval VM in egison directory
+[プログラミング言語Egison](http://www.egison.org/ja/)
 
-```shell
-# Vagrant box add would download 1GB file. After this, box config is added to ~/.vagrant.d/boxes
-$ vagrant box add haskell-eval http://download.fpcomplete.com/haskell-eval-alpha-2013-01-29.box
+## Articles in Japanese
 
-$ cd (The path to top of your egison files)
-$ vagrant init
-```
-Now, your egison directory should be like this.
-
-```shell
-hoge@fuga ~/dev/egison3 (takei-shg)
-$ ls
-LICENSE  README.md  Vagrantfile  benchmark  cabal-dev  dist  egison.cabal  elisp  hs-src  lib  sample  test
-```
-
-Check the Vagrantfile is in your directory.
-
-Now start to install the VM.
-
-```shell
-# Start to create VM image. It will takes several minutes.
-$ vagrant up
-```
-
-After the vagrant VM is ready, let's connect to the VM.
-
-```shell
-hoge@fuga ~/dev/egison3 (takei-shg)
-$ vagrant ssh
-Welcome to Ubuntu 12.04 LTS (GNU/Linux 3.2.0-23-generic-pae i686)
-
- * Documentation:  https://help.ubuntu.com/
-Welcome to your Vagrant-built virtual machine.
-Last login: Wed May  1 00:49:33 2013 from 10.0.2.2
-vagrant@precise32:~$
-```
-
-Now, You are connecting the VM via ssh.
-
-This VM has GHC 7.4.2 and some libraries from Stackage repository.  
-Unfortunately, cabal is not on the path, so let's set.
-
-```shell
-vagrant@precise32:~$ vi .bash_aliases
-
-export PATH=$PATH:~/.cabal/bin/
-
-vagrant@precise32:~$ . .bashrc
-vagrant@precise32:~$ cabal update
-```
-
-Check that you can call cabal. I recommend not to update cabal-install itself.
-
-### Install Egison
-
-The directory where the Vagrantfile exists is automatically mounted onto the Vagrant VM.  
-The path to the mounted directory is /vagrant
-
-```shell
-vagrant@precise32:~$ cd /vagrant
-vagrant@precise32:/vagrant$ ls
-benchmark  cabal-dev  dist  egison.cabal  elisp  hs-src  lib  LICENSE  README.md  sample  test  Vagrantfile
-```
-
-Now, let's build Egison!!
-
-```shell
-vagrant@precise32:~$ cabal install
-vagrant@precise32:/vagrant$ find ~/.cabal/ -name "egison"
-/home/vagrant/.cabal/bin/egison
-```
-
-### Try Egison!!
-
-```shell
-vagrant@precise32:~$ cd /vagrant
-vagrant@precise32:/vagrant$ egison sample/poker-hands.egi
-<Straight-Flush>
-<Flush>
-<Full-House>
-<Straight>
-<Nothing>
-Unbound variable: main
-```
-
-You can also execute Egison Interpreter.
-
-```shell
-vagrant@precise32:/vagrant$ egison
-Egison Version 3.0.0 (C) 2011-2013 Satoshi Egi
-http://egison.pira.jp
-Welcome to Egison Interpreter!
->
-```
-
-### Test Egison
-
-First, you should install egison with --enable-tests option.
-
-```shell
-vagrant@precise32:/vagrant$ cabal install --enable-tests
-```
-
-Now you can execute `cabal test`.
-
-```shell
-vagrant@precise32:/vagrant$ cabal test
-```
-
-### Take a Rest
-
-When you leave the development of Egison, type this.
-
-```shell
-$ cd (The path to egison)
-$ vagrant halt
-```
-
-This will shutdown your VM gracefully ([doc](http://docs-v1.vagrantup.com/v1/docs/getting-started/teardown.html)).
-
-When you want to delete the VM image, type this.
-
-```shell
-$ vagrant destroy
-```
-
-That's all. Enjoy!!
+[新しいプログラミング言語を作る理由──パターンマッチ指向プログラミング言語Egison紹介(第1回)](https://codeiq.jp/magazine/2014/10/16313/)
+[Egisonの価値](http://www.egison.org/~egi/essay/Egison.html)
+[人工知能](http://www.egison.org/~egi/essay/AI.html)
