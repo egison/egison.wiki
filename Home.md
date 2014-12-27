@@ -67,4 +67,7 @@
 ### Egisonユーザによる記事
 
 * [claustrophobia - Egisonのmatcherの定義（基本編）](http://xenophobia.hatenablog.com/entry/2013/05/08/234121)
+* [claustrophobia - Egisonプログラミング実例研究： pattern functionとmatcherの活用例](http://xenophobia.hatenablog.com/entry/2013/12/02/225511)
+* [claustrophobia - Egisonポーカー再考](http://xenophobia.hatenablog.com/entry/2014/07/28/182138)
+* [claustrophobia - Egisonで国士無双の判定（及び「速い」Egisonコードの書き方について少し）](http://xenophobia.hatenablog.com/entry/2014/12/25/172727)
 * [OpenSpace - Egison言語 例文辞典](http://www.openspc2.org/reibun/Egison/)
