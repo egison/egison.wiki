@@ -30,8 +30,8 @@
 ### Egisonについて言及している記事
 
 * [情報処理学会 - ソフトウエアジャパンアワード](https://www.ipsj.or.jp/award/softwarejapan_award.html)
-* [IPA - 2011年度「スーパークリエータ」](http://www.ipa.go.jp/files/000028881.pdf)
-* [IPA - 2011年度　採択案件概要](http://www.ipa.go.jp/jinzai/mitou/2011/2011_1/gaiyou/h-2.html)
+* [IPA未踏 - 2011年度「スーパークリエータ」](http://www.ipa.go.jp/files/000028881.pdf)
+* [IPA未踏 - 2011年度　採択案件概要](http://www.ipa.go.jp/jinzai/mitou/2011/2011_1/gaiyou/h-2.html)
 * [IPA - イベント：Egisonワークショップ開催のご案内](http://www.ipa.go.jp/jinzai/mitou/2012/event/egison20120707.html)
 
 ### 作者本人による記事
