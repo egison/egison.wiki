@@ -24,6 +24,8 @@
 
 ### Egisonについて言及している記事
 
+[情報処理学会 - ソフトウエアジャパンアワード](https://www.ipsj.or.jp/award/softwarejapan_award.html)
+
 ### 作者本人による記事
 
 * [新しいプログラミング言語を作る理由──パターンマッチ指向プログラミング言語Egison紹介(第1回)](https://codeiq.jp/magazine/2014/10/16313/)
