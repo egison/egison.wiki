@@ -4,7 +4,7 @@
 
 * [The Egison Programming Language](http://www.egison.org)
 * [egison/egison on GitHub](https://github.com/egison/egison)
-* [Egison Paper](http://arxiv.org/pdf/1407.0729.pdf)
+* [Egison Paper on ArXiv](http://arxiv.org/pdf/1407.0729.pdf)
 
 ## Articles
 
