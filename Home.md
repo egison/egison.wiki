@@ -39,3 +39,6 @@
 * [Egison開発記(修士編)](http://www.egison.org/~egi/essay/utcs.html)
 * [Egison開発記(卒論編)](http://www.egison.org/~egi/essay/utis2.html)
 * [Egison年表](http://www.egison.org/ja/history.html)
+* [Qiita - RubyにHaskellよりも強力なパターンマッチを実装した](http://qiita.com/egisatoshi/items/38f7f8aef32ac67ccd4b)
+* [Qiita - 続編 - RubyにHaskellよりも強力なパターンマッチを実装した](http://qiita.com/egisatoshi/items/dfa13e45edbc71430048)
+* [Qiita - 試して面白いプログラミング言語6選](http://qiita.com/egisatoshi/items/f728108344f87840dfef)
