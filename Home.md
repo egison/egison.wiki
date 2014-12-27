@@ -17,6 +17,10 @@
 
 ### By the Creator
 
+* [Essay - The 3 Exciting Moments Developing Egison](http://www.egison.org/blog/moments.html)
+* [Essay - Evolution of Programming Languages](http://www.egison.org/blog/evolution.html)
+* [Essay - My Aim - Thought on Artificial Intelligence](http://www.egison.org/blog/AI.html)
+
 ## Presentation on Egison
 
 * Rakuten Technology Conference 2014 - The Pattern-Matching-Oriented Programming Language Egison ([video](https://www.youtube.com/watch?v=AjA3cjupwbA#t=2053), [slide](http://www.slideshare.net/rakutentech/d2-egison-techconf?ref=http://www.slideshare.net/slideshow/embed_code/41146701))
