@@ -16,11 +16,15 @@
 ### By the Creator
 
 
-## Website in Japanese
+## 日本語による公式Webサイト
 
 * [プログラミング言語Egison](http://www.egison.org/ja/)
 
-## Articles in Japanese
+## Egisonについての日本語記事
+
+### Egisonについて言及している記事
+
+### 作者本人による記事
 
 * [新しいプログラミング言語を作る理由──パターンマッチ指向プログラミング言語Egison紹介(第1回)](https://codeiq.jp/magazine/2014/10/16313/)
 * [Egisonの価値](http://www.egison.org/~egi/essay/Egison.html)
