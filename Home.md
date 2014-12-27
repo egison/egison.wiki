@@ -60,7 +60,7 @@
 
 ## Other Information
 
-### Articles by who know Egison
+### Articles by Who Know Egison
 
 * [Waves of Questionable Answers - Present & Past Pattern Matching](http://jongejan.dk/pattern-matching-pastpresent/)
 
