@@ -60,11 +60,11 @@
 
 ## Other Information
 
-### Articles that Refer to Egison
+### Articles by who know Egison
 
 * [Waves of Questionable Answers - Present & Past Pattern Matching](http://jongejan.dk/pattern-matching-pastpresent/)
 
-### ユーザによる記事
+### Egisonユーザによる記事
 
 * [claustrophobia - Egisonのmatcherの定義（基本編）](http://xenophobia.hatenablog.com/entry/2013/05/08/234121)
 * [OpenSpace - Egison言語 例文辞典](http://www.openspc2.org/reibun/Egison/)
