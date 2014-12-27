@@ -46,3 +46,4 @@
 * [Qiita - RubyにHaskellよりも強力なパターンマッチを実装した](http://qiita.com/egisatoshi/items/38f7f8aef32ac67ccd4b)
 * [Qiita - 続編 - RubyにHaskellよりも強力なパターンマッチを実装した](http://qiita.com/egisatoshi/items/dfa13e45edbc71430048)
 * [Qiita - 試して面白いプログラミング言語6選](http://qiita.com/egisatoshi/items/f728108344f87840dfef)
+* [CS研究日記 - Egi言語](http://d.hatena.ne.jp/Egi/20100729/1280362351)
