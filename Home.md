@@ -1,4 +1,4 @@
-# Documentations on Egison
+# Available Information on Egison
 
 ## Website
 
