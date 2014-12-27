@@ -1,9 +1,10 @@
 # Available Information on Egison
 
-## Website of Egison
+## Egison Website and Paper
 
 * [The Egison Programming Language](http://www.egison.org)
 * [egison/egison on GitHub](https://github.com/egison/egison)
+* [Egison Paper](http://arxiv.org/pdf/1407.0729.pdf)
 
 ## Articles
 
