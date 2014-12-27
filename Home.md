@@ -34,6 +34,6 @@
 * [新しいプログラミング言語を作る理由──パターンマッチ指向プログラミング言語Egison紹介(第1回)](https://codeiq.jp/magazine/2014/10/16313/)
 * [Egisonの価値](http://www.egison.org/~egi/essay/Egison.html)
 * [人工知能](http://www.egison.org/~egi/essay/AI.html)
-* [Egison年表](http://www.egison.org/ja/history.html)
 * [Egison開発記(修士編)](http://www.egison.org/~egi/essay/utcs.html)
 * [Egison開発記(卒論編)](http://www.egison.org/~egi/essay/utis2.html)
+* [Egison年表](http://www.egison.org/ja/history.html)
