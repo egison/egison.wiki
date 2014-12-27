@@ -64,7 +64,7 @@
 
 * [Waves of Questionable Answers - Present & Past Pattern Matching](http://jongejan.dk/pattern-matching-pastpresent/)
 
-### Egisonユーザによる記事
+### Egisonユーザによる解説記事
 
 * [claustrophobia - Egisonのmatcherの定義（基本編）](http://xenophobia.hatenablog.com/entry/2013/05/08/234121)
 * [claustrophobia - Egisonプログラミング実例研究： pattern functionとmatcherの活用例](http://xenophobia.hatenablog.com/entry/2013/12/02/225511)
