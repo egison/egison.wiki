@@ -20,6 +20,7 @@
 * [Essay - The 3 Exciting Moments Developing Egison](http://www.egison.org/blog/moments.html)
 * [Essay - Evolution of Programming Languages](http://www.egison.org/blog/evolution.html)
 * [Essay - My Aim - Thought on Artificial Intelligence](http://www.egison.org/blog/AI.html)
+* [History of Egison](http://www.egison.org/history.html)
 
 ## Presentation on Egison
 
