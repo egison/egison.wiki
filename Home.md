@@ -56,6 +56,7 @@
 
 ### 作者によるプレゼンテーション
 
+* 東京大学での講演 - コンピュータのための新たな表現の追及 ([スライド](http://www.slideshare.net/rakutentech/egison))
 * [RubyKaigi 2014 - Egison Pattern-Matching in Ruby](http://rubykaigi.org/2014/presentation/S-SatoshiEgi) ([動画](https://www.youtube.com/watch?v=LC3AJsfjfr8&feature=youtu.be))
 * 未踏 成果報告会 プログラミング言語Egisonのコンパイラの開発 ([動画](https://www.youtube.com/watch?v=nYEiton7Anc))
 
