@@ -43,6 +43,7 @@
 ### 作者本人による記事
 
 * [新しいプログラミング言語を作る理由──パターンマッチ指向プログラミング言語Egison紹介(第1回)](https://codeiq.jp/magazine/2014/10/16313/)
+* [Egisonによる関数型プログラミング入門──パターンマッチ指向プログラミング言語Egison紹介(第2回)](https://codeiq.jp/magazine/2015/01/19157/)
 * [エッセイ - Egisonの価値](http://www.egison.org/~egi/essay/Egison.html)
 * [エッセイ - 人工知能](http://www.egison.org/~egi/essay/AI.html)
 * [初めての就活の際に書いた志望動機書](http://www.egison.org/~egi/etc/shiboudouki1.html)
